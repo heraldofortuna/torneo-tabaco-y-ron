@@ -66,7 +66,7 @@ const players1: PlayersData  = [
     id: 10,
     name: 'Heraldo',
     team: 'Realcoholicos FC',
-    photo: '',
+    photo: '/heraldo.jpg',
   },
   {
     id: 11,
@@ -195,7 +195,7 @@ const players2: PlayersData  = [
     id: 10,
     name: 'Heraldo',
     team: 'Realcoholicos FC',
-    photo: '',
+    photo: '/heraldo.jpg',
   },
   {
     id: 11,
@@ -350,7 +350,7 @@ const players3: PlayersData  = [
     id: 13,
     name: 'Heraldo',
     team: 'FC Coca Juniors',
-    photo: '',
+    photo: '/heraldo.jpg',
   },
   {
     id: 14,
@@ -500,7 +500,7 @@ const players4: PlayersData  = [
     id: 13,
     name: 'Heraldo',
     team: 'Sport Matozoide',
-    photo: '/default.jpg',
+    photo: '/heraldo.jpg',
   },
   {
     id: 14,
@@ -559,7 +559,7 @@ const players5: PlayersData  = [
     id: 1,
     name: 'Oscar Castro',
     team: 'Peña Independiente 76',
-    photo: '/default.jpg',
+    photo: '/oscar-castro.jpg',
     level: 4,
   },
   {
@@ -765,14 +765,14 @@ const players5: PlayersData  = [
     id: 30,
     name: 'Heraldo',
     team: 'FC Pajagoza',
-    photo: '/default.jpg',
+    photo: '/heraldo.jpg',
     level: 3,
   },
   {
     id: 31,
     name: 'Carlitos Cruz',
     team: 'FC Pajagoza',
-    photo: '/default.jpg',
+    photo: '/carlitos-cruz.jpg',
     level: 2.5,
   },
   {
@@ -790,7 +790,7 @@ const players6: PlayersData  = [
     id: 1,
     name: 'Oscar Castro',
     team: 'Peña Independiente 76',
-    photo: '/default.jpg',
+    photo: '/oscar-castro.jpg',
     level: 4,
   },
   {
@@ -996,14 +996,14 @@ const players6: PlayersData  = [
     id: 30,
     name: 'Heraldo',
     team: 'Matarelgusano F.C.',
-    photo: '/default.jpg',
+    photo: '/heraldo.jpg',
     level: 2.5,
   },
   {
     id: 31,
     name: 'Carlitos Cruz',
     team: 'Matarelgusano F.C.',
-    photo: '/default.jpg',
+    photo: '/carlitos-cruz.jpg',
     level: 2.5,
   },
   {
@@ -1017,11 +1017,11 @@ const players6: PlayersData  = [
 
 const currentPlayers: PlayersData = [
   // Los Alaracos FC
-  { id: 1, name: 'Heraldo', team: 'Los Alaracos FC', photo: '/default.jpg', level: 2, bajo: true },
+  { id: 1, name: 'Heraldo', team: 'Los Alaracos FC', photo: '/heraldo.jpg', level: 2, bajo: true },
   { id: 2, name: 'Kanuto', team: 'Los Alaracos FC', photo: '/kanuto.jpg', level: 4 },
   { id: 3, name: 'Piero', team: 'Los Alaracos FC', photo: '/piero.png', level: 4 },
   { id: 4, name: 'Josué', team: 'Los Alaracos FC', photo: '/default.jpg', level: 3 },
-  { id: 5, name: 'Briam', team: 'Los Alaracos FC', photo: '/default.jpg', level: 4, captain: true },
+  { id: 5, name: 'Briam', team: 'Los Alaracos FC', photo: '/briam.jpg', level: 4, captain: true },
   { id: 6, name: 'Pedro', team: 'Los Alaracos FC', photo: '/default.jpg', level: 3, bajo: true },
   { id: 7, name: 'Andres', team: 'Los Alaracos FC', photo: '/default.jpg', level: 3.5 },
   { id: 8, name: 'Kevin', team: 'Los Alaracos FC', photo: '/kevin.jpg', level: 4 },
@@ -1029,7 +1029,7 @@ const currentPlayers: PlayersData = [
   { id: 9, name: 'Mathias', team: 'Santa Carolina FC', photo: '/mathias.jpg', level: 3.5 },
   { id: 10, name: 'Frankito', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5 },
   { id: 11, name: 'Geampierre', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5, captain: true },
-  { id: 12, name: 'Rusian', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3, bajo: true },
+  { id: 12, name: 'Russo', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3, bajo: true },
   { id: 13, name: 'Dino', team: 'Santa Carolina FC', photo: '/dino.jpg', level: 2, bajo: true },
   { id: 14, name: 'Antony', team: 'Santa Carolina FC', photo: '/antony.jpg', level: 3.5 },
   { id: 15, name: 'Fabian', team: 'Santa Carolina FC', photo: '/fabian.jpg', level: 5 },
@@ -1039,7 +1039,7 @@ const currentPlayers: PlayersData = [
   { id: 18, name: 'Jozua', team: 'FC. Palao City', photo: '/jozua.jpg', level: 4.5, captain: true },
   { id: 19, name: 'Charly', team: 'FC. Palao City', photo: '/charly.jpg', level: 3.5 },
   { id: 20, name: 'Joaquín', team: 'FC. Palao City', photo: '/joaquin.jpg', level: 3 },
-  { id: 21, name: 'Carlitos Cruz', team: 'FC. Palao City', photo: '/default.jpg', level: 2, bajo: true },
+  { id: 21, name: 'Carlitos Cruz', team: 'FC. Palao City', photo: '/carlitos-cruz.jpg', level: 2, bajo: true },
   { id: 22, name: 'Leandro', team: 'FC. Palao City', photo: '/default.jpg', level: 4.5 },
   { id: 23, name: 'Fernando', team: 'FC. Palao City', photo: '/default.jpg' },
   { id: 24, name: 'Omar', team: 'FC. Palao City', photo: '/omar.jpg', level: 4 },
@@ -1048,10 +1048,10 @@ const currentPlayers: PlayersData = [
   { id: 26, name: 'Juan Piero', team: 'Peña Independiente 76', photo: '/juan-piero.jpg', level: 3 },
   { id: 27, name: 'Antony C', team: 'Peña Independiente 76', photo: '/default.jpg', level: 3.5 },
   { id: 28, name: 'Carlos Pachas', team: 'Peña Independiente 76', photo: '/default.jpg', level: 2.5, bajo: true, captain: true },
-  { id: 29, name: 'Pelao Cristofer', team: 'Peña Independiente 76', photo: '/default.jpg', level: 3 },
+  { id: 29, name: 'Pelao Cristofer', team: 'Peña Independiente 76', photo: '/pelao-cristofer.jpg', level: 3 },
   { id: 30, name: 'Pasculi', team: 'Peña Independiente 76', photo: '/default.jpg', level: 4 },
   { id: 31, name: 'Steve', team: 'Peña Independiente 76', photo: '/steve.jpg', level: 4.5 },
-  { id: 32, name: 'Oscar Castro', team: 'Peña Independiente 76', photo: '/default.jpg', level: 3.5 },
+  { id: 32, name: 'Oscar Castro', team: 'Peña Independiente 76', photo: '/oscar-castro.jpg', level: 3.5 },
 ];
 
 const results1: ResultsData  = [
@@ -3555,7 +3555,7 @@ const currentResults: ResultsData = [
         home: 'FC. Palao City',
         away: 'Santa Carolina FC',
         homeScorers: ['Omar', 'Leandro', 'Carlitos Cruz', 'Omar'],
-        awayScorers: ['Rusian', 'Geampierre', 'Geampierre'],
+        awayScorers: ['Russo', 'Geampierre', 'Geampierre'],
       },
       {
         home: 'Peña Independiente 76',
@@ -3598,7 +3598,7 @@ const currentResults: ResultsData = [
       {
         home: 'Santa Carolina FC',
         away: 'Los Alaracos FC',
-        homeScorers: ['Dino', 'Dino', 'Fabian', 'Fabian', 'Fabian', 'Antony', 'Rusian'],
+        homeScorers: ['Dino', 'Dino', 'Fabian', 'Fabian', 'Fabian', 'Antony', 'Russo'],
         awayScorers: ['Kevin', 'Andres'],
       },
       {
@@ -3719,12 +3719,48 @@ const currentResults: ResultsData = [
     name: 'Fecha 5',
     date: 'Miércoles 25 de Noviembre del 2026',
     matches: [
-      { home: 'Santa Carolina FC', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'Santa Carolina FC', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'Peña Independiente 76', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Santa Carolina FC', homeScorers: null, awayScorers: null },
+      {
+        home: 'Santa Carolina FC',
+        away: 'Peña Independiente 76',
+        homeScorers: ['Marco Ríos'],
+        awayScorers: ['Juan Piero', 'Pelao Cristofer'],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Los Alaracos FC',
+        homeScorers: [],
+        awayScorers: ['Briam', 'Kanuto'],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Peña Independiente 76',
+        homeScorers: ['Jozua', 'Jozua'],
+        awayScorers: ['Juan Piero'],
+      },
+      {
+        home: 'Santa Carolina FC',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Dino', 'Geampierre'],
+        awayScorers: ['Kanuto', 'Briam', 'Kanuto'],
+      },
+      {
+        home: 'Peña Independiente 76',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Oscar Castro', 'Juan Piero', 'Oscar Castro'],
+        awayScorers: ['Briam', 'Josué'],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Santa Carolina FC',
+        homeScorers: ['Omar', 'Leandro', 'Omar', 'Jozua'],
+        awayScorers: ['Dino', 'Dino'],
+        homeRedCards: ['Favio'],
+        awayRedCards: ['Geampierre'],
+      },
+    ],
+    absences: [
+      { player: 'Russo', team: 'Santa Carolina FC' },
+      { player: 'Carlos Pachas', team: 'Peña Independiente 76' },
     ],
   },
   {
