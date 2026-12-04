@@ -3665,6 +3665,13 @@ const currentResults: ResultsData = [
         awayScorers: ['Juan Piero', 'Juan Piero', 'Oscar Castro'],
       },
     ],
+    sanctions: [
+      {
+        team: 'Peña Independiente 76',
+        points: -1,
+        reason: 'no alinear a un bajo en su partido contra Los Alaracos FC.',
+      },
+    ],
     absences: [
       { player: 'Pedro', team: 'Los Alaracos FC' },
       { player: 'Cristiano Ojeda', team: 'Peña Independiente 76' },
