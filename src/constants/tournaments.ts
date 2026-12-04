@@ -445,7 +445,7 @@ const players4: PlayersData  = [
     id: 4,
     name: 'Antony C',
     team: 'FC Nueva generación',
-    photo: '/default.jpg',
+    photo: '/antony-c.jpg',
   },
   {
     id: 5,
@@ -580,7 +580,7 @@ const players5: PlayersData  = [
     id: 4,
     name: 'Antony C',
     team: 'Peña Independiente 76',
-    photo: '/default.jpg',
+    photo: '/antony-c.jpg',
     level: 4,
   },
   {
@@ -811,7 +811,7 @@ const players6: PlayersData  = [
     id: 4,
     name: 'Antony C',
     team: 'Peña Independiente 76',
-    photo: '/default.jpg',
+    photo: '/antony-c.jpg',
     level: 4,
   },
   {
@@ -1046,7 +1046,7 @@ const currentPlayers: PlayersData = [
   // Peña Independiente 76
   { id: 25, name: 'Cristiano Ojeda', team: 'Peña Independiente 76', photo: '/default.jpg', level: 3, bajo: true },
   { id: 26, name: 'Juan Piero', team: 'Peña Independiente 76', photo: '/juan-piero.jpg', level: 3 },
-  { id: 27, name: 'Antony C', team: 'Peña Independiente 76', photo: '/default.jpg', level: 3.5 },
+  { id: 27, name: 'Antony C', team: 'Peña Independiente 76', photo: '/antony-c.jpg', level: 3.5 },
   { id: 28, name: 'Carlos Pachas', team: 'Peña Independiente 76', photo: '/default.jpg', level: 2.5, bajo: true, captain: true },
   { id: 29, name: 'Pelao Cristofer', team: 'Peña Independiente 76', photo: '/pelao-cristofer.jpg', level: 3 },
   { id: 30, name: 'Pasculi', team: 'Peña Independiente 76', photo: '/default.jpg', level: 4 },
