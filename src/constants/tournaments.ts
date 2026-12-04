@@ -3768,12 +3768,15 @@ const currentResults: ResultsData = [
     name: 'Fecha 6',
     date: 'Miércoles 02 de Diciembre del 2026',
     matches: [
-      { home: 'FC. Palao City', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'Santa Carolina FC', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'Peña Independiente 76', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Santa Carolina FC', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'Santa Carolina FC', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
+      { home: 'FC. Palao City', away: 'Los Alaracos FC', homeScorers: ['Carlitos Cruz', 'Jozua', 'Jozua', 'Carlitos Cruz'], awayScorers: ['Briam', 'Kevin', 'Andres', 'Kevin', 'Josué', 'Josué'] },
+      { home: 'Santa Carolina FC', away: 'Peña Independiente 76', homeScorers: ['Frankito', 'Antony'], awayScorers: ['Pelao Cristofer', 'Juan Piero'] },
+      { home: 'Peña Independiente 76', away: 'Los Alaracos FC', homeScorers: ['Pelao Cristofer', 'Pelao Cristofer', 'Oscar Castro', 'Juan Piero'], awayScorers: [] },
+      { home: 'FC. Palao City', away: 'Santa Carolina FC', homeScorers: ['Jozua', 'Omar'], awayScorers: ['Marco Ríos', 'Frankito', 'Frankito'] },
+      { home: 'FC. Palao City', away: 'Peña Independiente 76', homeScorers: ['Carlitos Cruz', 'Jozua', 'Jozua'], awayScorers: ['Pasculi', 'Pasculi', 'Pelao Cristofer', 'Oscar Castro'] },
+      { home: 'Santa Carolina FC', away: 'Los Alaracos FC', homeScorers: ['Frankito', 'Fabian', 'Frankito', 'Russo', 'Antony'], awayScorers: ['Briam', 'Pedro'] },
+    ],
+    absences: [
+      { player: 'Dino', team: 'Santa Carolina FC' },
     ],
   },
   {
