@@ -3791,12 +3791,53 @@ const currentResults: ResultsData = [
     name: 'Fecha 7',
     date: 'Miércoles 09 de Diciembre del 2026',
     matches: [
-      { home: 'Santa Carolina FC', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'Santa Carolina FC', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'Peña Independiente 76', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Santa Carolina FC', homeScorers: null, awayScorers: null },
+      {
+        home: 'Santa Carolina FC',
+        away: 'Peña Independiente 76',
+        homeScorers: ['Fabian', 'Frankito'],
+        awayScorers: ['Antony C'],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Joaquín', 'Joaquín', 'Fernando', 'Fernando'],
+        awayScorers: [],
+      },
+      {
+        home: 'Santa Carolina FC',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Geampierre', 'Antony'],
+        awayScorers: ['Piero'],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Peña Independiente 76',
+        homeScorers: ['Jozua'],
+        awayScorers: ['Pasculi', 'Pelao Cristofer'],
+      },
+      {
+        home: 'Peña Independiente 76',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Steve', 'Pasculi', 'Juan Piero'],
+        awayScorers: ['Kevin'],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Santa Carolina FC',
+        homeScorers: ['Jozua', 'Leandro'],
+        awayScorers: ['Geampierre', 'Geampierre', 'Antony'],
+      },
+    ],
+    sanctions: [
+      {
+        team: 'Santa Carolina FC',
+        points: -3,
+        reason: 'no pagar a tiempo los 80 soles.',
+      },
+    ],
+    absences: [
+      { player: 'Favio', team: 'FC. Palao City' },
+      { player: 'Heraldo', team: 'Los Alaracos FC' },
     ],
   },
   {
