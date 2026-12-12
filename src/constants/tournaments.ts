@@ -1026,7 +1026,7 @@ const currentPlayers: PlayersData = [
   { id: 7, name: 'Andres', team: 'Los Alaracos FC', photo: '/default.jpg', level: 3.5 },
   { id: 8, name: 'Kevin', team: 'Los Alaracos FC', photo: '/kevin.jpg', level: 4 },
   // Santa Carolina FC
-  { id: 9, name: 'Mathias', team: 'Santa Carolina FC', photo: '/mathias.jpg', level: 3.5 },
+  { id: 9, name: 'Gustavo', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5 },
   { id: 10, name: 'Frankito', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5 },
   { id: 11, name: 'Geampierre', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5, captain: true },
   { id: 12, name: 'Russo', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3, bajo: true },
@@ -3933,6 +3933,12 @@ const currentRosterChanges: RosterChange[] = [
     team: "FC. Palao City",
     outPlayer: "Anyelo Bueno",
     inPlayer: "Fernando",
+  },
+  {
+    matchday: "Fecha 7",
+    team: "Santa Carolina FC",
+    outPlayer: "Mathias",
+    inPlayer: "Gustavo",
   },
 ];
 
