@@ -537,7 +537,7 @@ const players4: PlayersData  = [
     id: 19,
     name: 'Geampierre',
     team: 'TEMETO TABA FC',
-    photo: '/default.jpg',
+    photo: '/geampierre.jpg',
   },
   {
     id: 20,
@@ -623,7 +623,7 @@ const players5: PlayersData  = [
     id: 10,
     name: 'Geampierre',
     team: 'Temetotaba FC',
-    photo: '/default.jpg',
+    photo: '/geampierre.jpg',
     level: 3.5,
   },
   {
@@ -825,7 +825,7 @@ const players6: PlayersData  = [
     id: 6,
     name: 'Pasculi',
     team: 'Peña Independiente 76',
-    photo: '/default.jpg',
+    photo: '/pasculi.jpg',
     level: 4,
   },
   {
@@ -854,7 +854,7 @@ const players6: PlayersData  = [
     id: 10,
     name: 'Geampierre',
     team: 'Temetotaba FC',
-    photo: '/default.jpg',
+    photo: '/geampierre.jpg',
     level: 4,
   },
   {
@@ -1028,7 +1028,7 @@ const currentPlayers: PlayersData = [
   // Santa Carolina FC
   { id: 9, name: 'Gustavo', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5 },
   { id: 10, name: 'Frankito', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5 },
-  { id: 11, name: 'Geampierre', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3.5, captain: true },
+  { id: 11, name: 'Geampierre', team: 'Santa Carolina FC', photo: '/geampierre.jpg', level: 3.5, captain: true },
   { id: 12, name: 'Russo', team: 'Santa Carolina FC', photo: '/default.jpg', level: 3, bajo: true },
   { id: 13, name: 'Dino', team: 'Santa Carolina FC', photo: '/dino.jpg', level: 2, bajo: true },
   { id: 14, name: 'Antony', team: 'Santa Carolina FC', photo: '/antony.jpg', level: 3.5 },
@@ -1049,7 +1049,7 @@ const currentPlayers: PlayersData = [
   { id: 27, name: 'Antony C', team: 'Peña Independiente 76', photo: '/antony-c.jpg', level: 3.5 },
   { id: 28, name: 'Carlos Pachas', team: 'Peña Independiente 76', photo: '/default.jpg', level: 2.5, bajo: true, captain: true },
   { id: 29, name: 'Pelao Cristofer', team: 'Peña Independiente 76', photo: '/pelao-cristofer.jpg', level: 3 },
-  { id: 30, name: 'Pasculi', team: 'Peña Independiente 76', photo: '/default.jpg', level: 4 },
+  { id: 30, name: 'Pasculi', team: 'Peña Independiente 76', photo: '/pasculi.jpg', level: 4 },
   { id: 31, name: 'Steve', team: 'Peña Independiente 76', photo: '/steve.jpg', level: 4.5 },
   { id: 32, name: 'Oscar Castro', team: 'Peña Independiente 76', photo: '/oscar-castro.jpg', level: 3.5 },
 ];
