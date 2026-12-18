@@ -3845,12 +3845,49 @@ const currentResults: ResultsData = [
     name: 'Fecha 8',
     date: 'Miércoles 16 de Diciembre del 2026',
     matches: [
-      { home: 'FC. Palao City', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'Santa Carolina FC', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Santa Carolina FC', homeScorers: null, awayScorers: null },
-      { home: 'Peña Independiente 76', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
-      { home: 'FC. Palao City', away: 'Peña Independiente 76', homeScorers: null, awayScorers: null },
-      { home: 'Santa Carolina FC', away: 'Los Alaracos FC', homeScorers: null, awayScorers: null },
+      {
+        home: 'FC. Palao City',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Omar', 'Omar', 'Omar'],
+        awayScorers: [],
+      },
+      {
+        home: 'Santa Carolina FC',
+        away: 'Peña Independiente 76',
+        homeScorers: ['Antony'],
+        awayScorers: ['Juan Piero'],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Santa Carolina FC',
+        homeScorers: ['Jozua', 'Jozua', 'Omar', 'Charly', 'Omar'],
+        awayScorers: ['Russo', 'Geampierre', 'Fabian', 'Russo', 'Dino', 'Dino'],
+      },
+      {
+        home: 'Peña Independiente 76',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Pelao Cristofer', 'Cristiano Ojeda', 'Cristiano Ojeda'],
+        awayScorers: [],
+      },
+      {
+        home: 'FC. Palao City',
+        away: 'Peña Independiente 76',
+        homeScorers: ['Carlitos Cruz', 'Jozua'],
+        awayScorers: ['Pasculi', 'Pasculi', 'Cristiano Ojeda', 'Pasculi', 'Oscar Castro'],
+      },
+      {
+        home: 'Santa Carolina FC',
+        away: 'Los Alaracos FC',
+        homeScorers: ['Russo', 'Fabian', 'Fabian', 'Fabian', 'Geampierre', 'Frankito', 'Frankito', 'Gustavo'],
+        awayScorers: ['Kevin'],
+      },
+    ],
+    sanctions: [
+      {
+        team: 'Santa Carolina FC',
+        points: -1,
+        reason: 'no haber hecho jugar a un bajo los 8 minutos mínimos en cancha.',
+      },
     ],
   },
   {
